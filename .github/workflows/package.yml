@@ -441,7 +441,7 @@ jobs:
       # window between "release exists" and "assets attached" is one a router can fall
       # into, and `latest` does not resolve to a draft.
       - if: steps.state.outputs.published != 'true'
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3.1.1
         with:
           files: dist/*
           body_path: ${{ inputs.notes-file }}
